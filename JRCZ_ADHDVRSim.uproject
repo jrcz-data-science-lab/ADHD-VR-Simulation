@@ -22,10 +22,6 @@
 		}
 	],
 	"TargetPlatforms": [
-		"Android",
-		"IOS",
-		"Linux",
-		"Mac",
 		"PS4",
 		"PS5",
 		"Windows",
@@ -33,6 +29,6 @@
 		"Switch",
 		"XboxOne",
 		"XSX",
-		"VisionOS"
+		"Android"
 	]
 }
